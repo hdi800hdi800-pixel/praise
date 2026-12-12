@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>몸이 먼저 움직였다 · 청연 북클럽 2기</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="몸이 먼저 움직였다">
+<meta property="og:description" content="청연 북클럽 2기 · 톰 라이트 「그리스도인의 미덕」 · 약 3분 영상">
+<meta property="og:image" content="https://hdi800hdi800-pixel.github.io/praise/bookclub-virtue-v2-thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:#1d140d;color:#f4ecdc;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.wrap{max-width:460px;margin:0 auto;padding:16px 16px 40px}
+.top{display:flex;align-items:center;gap:10px;margin:4px 2px 14px}
+.top img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:#2b1e13}
+.top b{font-size:15px;letter-spacing:.02em}
+.top span{font-size:12px;color:#c9b48a;display:block;margin-top:1px}
+.player{position:relative;width:100%;aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden}
+.player video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.snd{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(20,12,6,.55);color:#fff;font-size:15px;line-height:34px;text-align:center;padding:0;cursor:pointer;z-index:3}
+.big{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;cursor:pointer}
+.big i{width:72px;height:72px;border-radius:50%;background:rgba(46,30,18,.62);display:block;position:relative}
+.big i:after{content:"";position:absolute;left:29px;top:21px;border-left:24px solid #faf4e8;border-top:15px solid transparent;border-bottom:15px solid transparent}
+.big.hide{display:none}
+h1{font-size:26px;margin:20px 2px 4px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:13px;color:#c9b48a;margin:0 2px 18px}
+.box{background:#2a1d12;border:1px solid #4a3722;border-radius:12px;padding:16px 16px 14px;margin:0 0 14px}
+.box h2{font-size:12px;letter-spacing:.12em;color:#e9c46a;margin:0 0 10px;font-weight:700}
+.verse{font-family:'Noto Serif KR','Nanum Myeongjo',serif;font-size:17px;line-height:1.75;margin:0}
+.verse em{font-style:normal;color:#e9c46a}
+.ref{font-size:12px;color:#c9b48a;margin:8px 0 0}
+.five{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.five span{background:#3a2a1a;border-radius:999px;padding:6px 11px;font-size:13px}
+ol{margin:0;padding-left:20px}
+ol li{font-size:15px;line-height:1.65;margin:0 0 8px}
+.note{font-size:11.5px;color:#a99573;line-height:1.6;margin:18px 2px 0}
+.pop{position:fixed;inset:0;background:rgba(10,6,3,.72);display:none;align-items:center;justify-content:center;padding:20px;z-index:20}
+.pop.on{display:flex}
+.card{background:#fff8ea;color:#2b1c10;border-radius:14px;padding:20px 18px;max-width:380px;width:100%}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0 0 10px;font-size:13.5px;line-height:1.6}
+.card code{display:block;background:#efe3c9;border-radius:8px;padding:8px 10px;font-size:12px;word-break:break-all;margin:0 0 12px}
+.card a,.card button{display:block;width:100%;text-align:center;text-decoration:none;border:0;border-radius:10px;padding:12px 10px;margin:0 0 8px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit}
+.card a.p{background:#2b1c10;color:#fff8ea}
+.card a.s,.card button.s{background:#e6d6b2;color:#2b1c10}
+.card button.c{background:transparent;color:#6b5438;font-weight:500}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <img src="kids-1jn5-logo.png" alt="청연교회" onerror="this.style.display='none'">
+    <div><b>청연교회 북클럽 2기</b><span>그리스도인의 미덕 · 톰 라이트</span></div>
+  </div>
+
+  <div class="player" id="pl">
+    <video id="v" src="bookclub-virtue-v2.mp4" poster="bookclub-virtue-v2-poster.jpg" playsinline preload="metadata"></video>
+    <button class="snd" id="snd" type="button" aria-label="소리 켜기 또는 끄기">🔊</button>
+    <div class="big" id="big"><i></i></div>
+  </div>
+
+  <h1>몸이 먼저 움직였다</h1>
+  <p class="sub">톰 라이트 「그리스도인의 미덕」 · 약 3분</p>
+
+  <div class="box">
+    <h2>오늘의 말씀</h2>
+    <p class="verse">너희는 택하신 족속이요 <em>왕 같은 제사장들</em>이요 거룩한 나라요 그의 소유가 된 백성이니</p>
+    <p class="ref">베드로전서 2:9 (개역개정)</p>
+  </div>
+
+  <div class="box">
+    <h2>미덕의 다섯 고리</h2>
+    <p class="five"><span>성경</span><span>이야기</span><span>본보기</span><span>공동체</span><span>실천</span></p>
+  </div>
+
+
+  <p class="note">AI 이미지와 AI 음악으로 만든 영상입니다.</p>
+</div>
+
+<div class="pop" id="pop">
+  <div class="card">
+    <h3>이 페이지를 공유하려면</h3>
+    <p>지금은 미리보기 주소입니다. 아래 4개 파일을 한 번에 올리면 공유 링크가 만들어집니다.</p>
+    <p style="font-size:12.5px;margin-bottom:8px">bookclub-virtue-v2.html · bookclub-virtue-v2.mp4 · bookclub-virtue-v2-thumb.jpg · bookclub-virtue-v2-poster.jpg</p>
+    <code id="url"></code>
+    <a class="p" href="https://github.com/hdi800hdi800-pixel/praise/upload/main" target="_blank" rel="noopener">깃허브에 올리기</a>
+    <a class="s" href="https://app.netlify.com/drop" target="_blank" rel="noopener">넷리파이 드롭</a>
+    <button class="s" id="cp" type="button">링크 복사</button>
+    <button class="c" id="cl" type="button">닫기</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var v=document.getElementById('v'),big=document.getElementById('big'),snd=document.getElementById('snd');
+  function toggle(){ if(v.paused){ v.play(); big.classList.add('hide'); } else { v.pause(); big.classList.remove('hide'); } }
+  big.addEventListener('click',toggle);
+  v.addEventListener('click',toggle);
+  v.addEventListener('ended',function(){ big.classList.remove('hide'); });
+  snd.addEventListener('click',function(e){ e.stopPropagation(); v.muted=!v.muted; snd.textContent=v.muted?'🔇':'🔊'; });
+  var h=location.hostname;
+  if(!(/github\.io$/.test(h)||/netlify\.app$/.test(h))){
+    var name=location.pathname.split('/').pop()||'bookclub-virtue-v2.html';
+    var link='https://hdi800hdi800-pixel.github.io/praise/'+name;
+    document.getElementById('url').textContent=link;
+    setTimeout(function(){document.getElementById('pop').classList.add('on');},600);
+    document.getElementById('cl').addEventListener('click',function(){document.getElementById('pop').classList.remove('on');});
+    document.getElementById('cp').addEventListener('click',function(){
+      var b=this;
+      function ok(){b.textContent='복사됨';setTimeout(function(){b.textContent='링크 복사';},1500);}
+      try{ if(navigator.clipboard){ navigator.clipboard.writeText(link).then(ok); return; } }catch(e){}
+      var t=document.createElement('textarea');t.value=link;document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(t);ok();
+    });
+  }
+})();
+</script>
+</body>
+</html>
